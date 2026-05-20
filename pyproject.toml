@@ -13,7 +13,7 @@ dependencies = [
   "torch==2.8.0",
   "torchvision==0.23.0",
   "einops==0.8.1",
-  "transformers==4.56.1",
+  "transformers==5.0.0rc3",
   "safetensors==0.4.5",
   "fire==0.7.1",
   "openai==2.8.1",
